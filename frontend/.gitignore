@@ -1,0 +1,17 @@
+@"
+venv/
+backend/venv/
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/
+logs/
+*.log
+*.dll
+*.exe
+frontend/dist/
+backend/static/
+"@ | Out-File -Encoding utf8 .gitignore 

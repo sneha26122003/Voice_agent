@@ -1,0 +1,15 @@
+
+
+
+
+cat > .gitignore << 'EOF'
+venv/
+backend/venv/
+node_modules/
+__pycache__/
+*.pyc
+*.dll
+*.exe
+.env
+venv/
+backend/venv/
